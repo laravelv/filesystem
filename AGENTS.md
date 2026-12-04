@@ -1,4 +1,4 @@
-# Agent Guide — laravel-v/filesystem
+# Agent Guide — laravelv/filesystem
 
 Standalone filesystem package. `safe_path` must keep every operation inside
 the root — test path traversal (`..`) when touching it. The S3 mirror is a
