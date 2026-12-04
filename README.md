@@ -9,7 +9,7 @@ the surface against bucket-style storage.
 ```sh
 mkdir -p .vmodules/laravelv
 git clone https://github.com/laravelv/filesystem .vmodules/laravelv/filesystem
-git -C .vmodules/laravelv/filesystem checkout v0.1.0
+git -C .vmodules/laravelv/filesystem checkout v0.5.0
 ```
 
 ## Use
