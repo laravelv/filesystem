@@ -3,15 +3,16 @@
 [![CI](https://github.com/laravelv/filesystem/actions/workflows/ci.yml/badge.svg)](https://github.com/laravelv/filesystem/actions/workflows/ci.yml) [![Version](https://img.shields.io/github/v/tag/laravelv/filesystem)](https://github.com/laravelv/filesystem/releases)
 
 Filesystem abstraction for Laravel V (`import laravelv.filesystem`).
-`Filesystem` roots all paths under one directory; `S3Filesystem` mirrors
-the surface against bucket-style storage.
+`Filesystem` roots all paths under one directory (traversal- and
+symlink-jailed); `S3Filesystem` is a real SigV4 S3-compatible client
+(put/get/delete/size/list/presigned URLs/multipart).
 
 ## Install
 
 ```sh
 mkdir -p .vmodules/laravelv
 git clone https://github.com/laravelv/filesystem .vmodules/laravelv/filesystem
-git -C .vmodules/laravelv/filesystem checkout v0.5.0
+git -C .vmodules/laravelv/filesystem checkout v0.6.0
 ```
 
 ## Use

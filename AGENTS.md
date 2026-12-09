@@ -1,7 +1,8 @@
 # Agent Guide — laravelv/filesystem
 
 Standalone filesystem package. `safe_path` must keep every operation inside
-the root — test path traversal (`..`) when touching it. The S3 mirror is a
-local-backed stand-in; keep both surfaces identical.
+the root — test path traversal (`..`) AND symlink escape when touching it.
+`S3Filesystem` is a real SigV4 client (`net.s3`); keep the key-jailing
+identical to `Filesystem.safe_path`.
 
 Verify: `v vet . && v test .` (plus stock 0.5.2 loop before push).
