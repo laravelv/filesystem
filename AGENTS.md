@@ -5,4 +5,4 @@ the root — test path traversal (`..`) AND symlink escape when touching it.
 `S3Filesystem` is a real SigV4 client (`net.s3`); keep the key-jailing
 identical to `Filesystem.safe_path`.
 
-Verify: `v vet . && v test .` (plus stock 0.5.2 loop before push).
+Verify: `v vet . && v test .` (plus stock 0.5.3 loop before push).
