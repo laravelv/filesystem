@@ -12,7 +12,7 @@ symlink-jailed); `S3Filesystem` is a real SigV4 S3-compatible client
 ```sh
 mkdir -p .vmodules/laravelv
 git clone https://github.com/laravelv/filesystem .vmodules/laravelv/filesystem
-git -C .vmodules/laravelv/filesystem checkout v0.7.0
+git -C .vmodules/laravelv/filesystem checkout v0.7.1
 ```
 
 ## Use
